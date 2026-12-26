@@ -325,7 +325,7 @@ function formular_() {
     " </svg>",
     " <p class=\"kicker\">MonChéri Pétanque</p>",
     " <h1>Vereins&shy;kollektion</h1>",
-    " <p class=\"deadline\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"3\"/><path d=\"M7 2v6m10-6v6M3 11h18\"/></svg><span>Bestellung und Zahlung bis <strong><time id=\"deadline\" datetime=\"2026-12-31\">31.12.2026</time></strong></span></p>",
+    " <p class=\"deadline\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"3\"/><path d=\"M7 2v6m10-6v6M3 11h18\"/></svg><span>Bestellung bis <strong><time id=\"deadline\" datetime=\"2026-12-31\">31.12.2026</time></strong><br>Zahlung bis <strong><time id=\"payment-deadline\" datetime=\"2027-01-30\">30.01.2027</time></strong></span></p>",
     "</div>",
     "<div id=\"notice\" role=\"status\">Bestellrunde wird geladen …</div>",
     "<p id=\"fallback\" hidden><a id=\"direct\" target=\"_blank\" rel=\"noreferrer\">Bestellformular direkt öffnen</a> – dort wählst du deine Artikel noch einmal aus.</p>",

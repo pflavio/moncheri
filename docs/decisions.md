@@ -13,3 +13,7 @@ Die [Vereinsseite im Repository](index.html) bleibt die Quelle für das [eingebe
 ## 26.12.2026 · Freigabe durch Philip
 
 Philip hat die Gestaltung nach der Vorschau freigegeben und die Veröffentlichung beauftragt. Damit entfällt der Entwurfsstatus. [PR #1](https://github.com/pflavio/moncheri/pull/1) wurde in main übernommen und über GitHub Pages für [die Vereinskollektion](https://moncheri.pflavio.com/) veröffentlicht. Die separate Google-Bereitstellung bleibt unverändert.
+
+## 26.12.2026 · Zahlungsfrist
+
+Philip legt für die [Vereinskollektion](https://moncheri.pflavio.com/) den 30.01.2027 als Zahlungsfrist fest. Damit entfällt die gemeinsame Frist für Bestellung und Zahlung. Der Bestellschluss bleibt unverändert und wird für Mitglieder weiterhin aus der Verwaltung übernommen.
