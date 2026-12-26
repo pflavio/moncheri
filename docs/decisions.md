@@ -9,3 +9,7 @@ Philip möchte die Bestellseite im bestehenden Repository neu gestalten lassen. 
 Die Bildergalerie mit Filtern für Druck und Stick ersetzt im Entwurf die aufklappbare Liste. Ein Dialog zeigt das gewählte Modell mit Schnitt, Größe, Bestellart und Preis. So lassen sich auf dem Handy mehrere Modelle vergleichen, ohne die Auswahlfelder aller Artikel durchzugehen. Die Farben greifen das Vereinslogo auf. Die Gestaltung ist ein Vorschlag zur Prüfung.
 
 Die [Vereinsseite im Repository](index.html) bleibt die Quelle für das [eingebettete Google-Formular](../apps-script/Code.gs). Der [Browser-Test](../tools/test_form.py) verwendet eine simulierte Verwaltung. Er löst keine Bestellung aus. Für die Veröffentlichung gelten die [Hinweise zum Google-Direktlink und zu GitHub Pages](../README.md).
+
+## 26.12.2026 · Freigabe durch Philip
+
+Philip hat die Gestaltung nach der Vorschau freigegeben und die Veröffentlichung beauftragt. Damit entfällt der Entwurfsstatus. [PR #1](https://github.com/pflavio/moncheri/pull/1) wurde in main übernommen und über GitHub Pages für [die Vereinskollektion](https://moncheri.pflavio.com/) veröffentlicht. Die separate Google-Bereitstellung bleibt unverändert.
