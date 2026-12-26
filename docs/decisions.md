@@ -17,3 +17,7 @@ Philip hat die Gestaltung nach der Vorschau freigegeben und die Veröffentlichun
 ## 26.12.2026 · Zahlungsfrist
 
 Philip legt für die [Vereinskollektion](https://moncheri.pflavio.com/) den 30.01.2027 als Zahlungsfrist fest. Damit entfällt die gemeinsame Frist für Bestellung und Zahlung. Der Bestellschluss bleibt unverändert und wird für Mitglieder weiterhin aus der Verwaltung übernommen.
+
+## 26.12.2026 · Korrektur durch Philip
+
+Der 31.12.2026 gilt ausschließlich für Rückmeldungen. Bestellungen und Zahlungen sind bis einschließlich 30.01.2027 möglich (Ortszeit Berlin). Das ersetzt die getrennten Fristen aus [PR #3](https://github.com/pflavio/moncheri/pull/3). Das Mitgliederformular verwendet wieder die gemeinsame Frist aus Einrichtung B12.

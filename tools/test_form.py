@@ -266,8 +266,8 @@ def check_cart(session, expected):
 def test_variants(browser, name, size):
     session = Session(browser, size)
     expect(session.page.locator("button.product")).to_have_count(len(groups()))
-    expect(session.page.locator("#deadline")).to_have_text("31.12.2026")
-    expect(session.page.locator("#payment-deadline")).to_have_text("30.01.2027")
+    expect(session.page.locator("#deadline")).to_have_text("30.01.2027")
+    expect(session.page.locator(".deadline")).to_contain_text("Bestellung und Zahlung bis")
     session.no_overflow(f"{name} Sortiment")
     session.shot(f"{name}-sortiment")
     for method, count in (("Druck", 1), ("Stick", 5), ("", len(groups()))):
@@ -345,7 +345,7 @@ def test_member(browser, name, size):
     page.reload()
     expect(page.locator("#notice")).to_contain_text("Das ist ein Probelauf.")
     expect(page.locator("#deadline")).to_have_text("31.12.2099")
-    expect(page.locator("#payment-deadline")).to_have_text("30.01.2027")
+    expect(page.locator(".deadline")).to_contain_text("Bestellung und Zahlung bis")
     add(session, "polo-h", qty=2, note="Pétanque")
     add(session, "mt500-d", own=True)
     session.to_cart()
